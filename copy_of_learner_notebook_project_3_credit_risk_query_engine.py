@@ -134,6 +134,8 @@ import re
 import os
 import streamlit as st
 
+from pathlib import Path
+
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.messages import HumanMessage, SystemMessage
@@ -271,6 +273,10 @@ NPA definition: asset_classification IN ('Substandard', 'Doubtful', 'Loss')
 ground_truth=pd.read_csv("/content/test_queries.csv")
 
 ground_truth.head()
+
+CSV_PATH = Path(__file__).resolve().parent / "test_queries.csv"
+
+test_queries = pd.read_csv(CSV_PATH)
 
 """## **Verified Query Template Library**
 
