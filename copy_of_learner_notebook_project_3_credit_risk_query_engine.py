@@ -188,7 +188,7 @@ tables
 
 for table_name in ['sector_master', 'loan_master', 'borrower_rating', 'provisioning']:
     print(f"\n--- {table_name} ---")
-    display(pd.read_sql_query(f"SELECT * FROM {table_name} LIMIT 3", conn))
+    st.dataframe(pd.read_sql_query(f"SELECT * FROM {table_name} LIMIT 3", conn))
 
 """Define the database schema that will be provided to the LLM in the prompts."""
 
