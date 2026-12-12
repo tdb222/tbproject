@@ -120,8 +120,6 @@ This is a Python Notebook file with blocks of code pre-filled in alignment with 
 ## **Installing and Importing Necessary Libraries and Dependencies**
 """
 
-!pip install -q langchain langchain-core langchain-openai pandas numpy sqlparse
-
 """**Note**:
 - After running the above cell, kindly restart the runtime (for Google Colab) or notebook kernel (for VSCode/Jupyter Notebook), and run all cells sequentially from the next cell.
 - On executing the above line of code, you might see a warning regarding package dependencies. This error message can be ignored as the above code ensures that all necessary libraries and their dependencies are maintained to successfully execute the code in ***this notebook***.
