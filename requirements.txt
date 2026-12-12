@@ -4,3 +4,4 @@ langchain-openai
 pandas
 numpy
 sqlparse
+streamlit
